@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Good Shot Selection in Basketball</title>
+  <link rel="stylesheet" href="css/scratch.css">
+</head>
+<body>
+
+  <!-- Div 1: Resume and page navigation -->
+  <div class="nav-bar" id="top">
+    <strong>Hoops &amp; Analytics</strong>
+    <div>
+      <a href="index.html">Resume</a>
+      <a href="app.html">Play Clutch-Time Simulator</a>
+      <a href="#tableau-section">Jump to Data</a>
+    </div>
+  </div>
+
+  <!-- Div 2: Hero Banner -->
+  <div class="hero-block">
+    <h1>Good Shot Selection in Basketball</h1>
+    <p>Better decisions, smarter spacing, and higher-percentage shots lead to better results.</p>
+  </div>
+
+  <!-- Div 3: Main Content Block -->
+  <div class="content-wrapper">
+    <h2 class="section-heading">Three Keys to Good Shot Selection</h2>
+    <!-- Unordered list embedded inside an ordered list -->
+    <ol>
+      <li><strong>Choose High-Percentage Shots</strong>
+        <ul>
+          <li>Look for shots near the rim and open shots from favorable positions.</li>
+          <li>Avoid contested, low-percentage shots when a better option is available.</li>
+        </ul>
+      </li>
+      <li><strong>Use Spacing and Patience</strong>
+        <ul>
+          <li>Create open space by moving the ball and setting effective screens.</li>
+          <li>Wait for the offense to develop rather than forcing an early shot.</li>
+        </ul>
+      </li>
+      <li><strong>Understand the Situation</strong>
+        <ul>
+          <li>Consider the score, time remaining, and quality of the defender.</li>
+          <li>Take the right shot based on the game situation and team strengths.</li>
+        </ul>
+      </li>
+    </ol>
+
+    <h2 class="section-heading">How Shot Selection Has Changed</h2>
+    <img src="assets/img/shot-selection.png" alt="NBA shot locations in the 2001-02 and 2019-20 seasons, highlighting the shift toward shots near the rim and three-point line" class="feature-img">
+
+    <h2 class="section-heading">Film Room: Breaking Down the Game</h2>
+    <p><em>Note: YouTube embeds require a live web server (GitHub Pages) and may show an error when opened directly from Finder.</em></p>
+    <div class="video-container">
+      <!-- Replace the video ID after /embed/ with any YouTube video ID you prefer -->
+      <iframe src="https://www.youtube.com/embed/1yZKmW3gISA?si=MlTC9YYr0_KWXOEo"
+              title="YouTube video player"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              allowfullscreen></iframe>
+    </div>
+
+    <h2 class="section-heading" id="tableau-section">Interactive Basketball Analytics (Tableau)</h2>
+    <p>Explore the live, interactive chart below:</p>
+
+    <div class="tableauPlaceholder" id="viz1797417591652" style="position: relative; width: 100%; max-width: 1300px;">
+      <noscript>
+        <a href="#">
+          <img alt="NBAShots" src="https://public.tableau.com/static/images/NB/NBAShots_15945788351370/NBAShots/1_rss.png" style="border: none">
+        </a>
+      </noscript>
+      <object class="tableauViz" style="display:none;">
+        <param name="host_url" value="https%3A%2F%2Fpublic.tableau.com%2F">
+        <param name="embed_code_version" value="3">
+        <param name="site_root" value="">
+        <param name="name" value="NBAShots_15945788351370&#47;NBAShots">
+        <param name="tabs" value="no">
+        <param name="toolbar" value="yes">
+        <param name="static_image" value="https://public.tableau.com/static/images/NB/NBAShots_15945788351370/NBAShots/1.png">
+        <param name="animate_transition" value="yes">
+        <param name="display_static_image" value="yes">
+        <param name="display_spinner" value="yes">
+        <param name="display_overlay" value="yes">
+        <param name="display_count" value="yes">
+        <param name="language" value="en-US">
+      </object>
+    </div>
+    <script type="text/javascript">
+      var divElement = document.getElementById("viz1797417591652");
+      var vizElement = divElement.getElementsByTagName("object")[0];
+      function resizeTableau() {
+        var availableWidth = divElement.offsetWidth;
+        vizElement.style.width = "100%";
+        vizElement.style.height = Math.round(availableWidth * 827 / 1300) + "px";
+      }
+      resizeTableau();
+      window.addEventListener("resize", resizeTableau);
+      var scriptElement = document.createElement("script");
+      scriptElement.src = "https://public.tableau.com/javascripts/api/viz_v1.js";
+      vizElement.parentNode.insertBefore(scriptElement, vizElement);
+    </script>
+
+    <p style="margin-top: 30px; text-align: center;">
+      <a href="#top">Back to Top &uarr;</a>
+    </p>
+  </div>
+
+</body>
+</html>
